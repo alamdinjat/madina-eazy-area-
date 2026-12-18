@@ -1,9 +1,8 @@
-
 {
   "id": "./",
-  "name": "Madina Agriculture Farm",
-  "short_name": "Madina Farm",
-  "description": "Madina Agriculture Farm - Agriculture and Land Measurement",
+  "name": "Madina Eazy Area",
+  "short_name": "Eazy Area",
+  "description": "Madina Eazy Area - Agriculture and Land Measurement",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,4 +10,3 @@
   "background_color": "#ffffff",
   "theme_color": "#228B22"
 }
-manifest.webmanifest
